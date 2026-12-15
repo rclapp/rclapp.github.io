@@ -13,3 +13,6 @@ minima:
     github: rclapp
 exclude:
   - README.md
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
