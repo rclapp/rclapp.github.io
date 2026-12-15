@@ -1,0 +1,15 @@
+title: Ryan Clapp
+description: Home Assistant builds and write-ups.
+url: "https://rclapp.github.io"
+baseurl: ""
+theme: minima
+permalink: /:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+github_username: rclapp
+minima:
+  social_links:
+    github: rclapp
+exclude:
+  - README.md
