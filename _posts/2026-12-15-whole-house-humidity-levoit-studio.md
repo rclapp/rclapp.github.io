@@ -1,13 +1,14 @@
 ---
 title: "Whole-house humidity on a budget: three Levoit Studios and Home Assistant"
 description: "Three room humidifiers, real room sensors and a weather-aware bedtime schedule keep our bedrooms at 40–45% all winter, without a whole-home system."
+image: /assets/img/home-climate-bedroom.png
 tags: [home-assistant, humidity, levoit, vesync]
 ---
 {% raw %}
 
 Three room humidifiers and a few Home Assistant automations now keep our bedrooms at 40–45% humidity overnight, all winter. That's the comfortable, no-condensation range, and we got there without a whole-home system.
 
-Our house dries out fast in winter. With no humidifier, the rooms sat at 38–42% during the day and fell to 36–38% overnight, which is exactly when we're in them. The obvious fix is a whole-home humidifier on the furnace. That means an install, a water line, a drain, a pad to replace, and one setpoint for every room whether anyone is in it or not.
+Our house dries out fast in winter. Last February it bottomed out at 15%. Even in December, with no humidifier, the rooms sat at 38–42% during the day and fell to 36–38% overnight, which is exactly when we're in them. The obvious fix is a whole-home humidifier on the furnace. That means an install, a water line, a drain, a pad to replace, and one setpoint for every room whether anyone is in it or not.
 
 I went the other way. One small humidifier in each bedroom, each one controlled by a real room sensor, on a schedule that only works hard before bedtime. The targets also move with the weather outside. This post walks through how it's built and what the data showed.
 
@@ -183,6 +184,11 @@ The dashboard answers one question per room at a glance: is the humidity inside 
 - **Last 24 hours:** all room temperatures, all humidity, dew point, and an on/off timeline of every hygrostat and Studio.
 - **Trends tab:** 7 days of hourly averages for temperature, humidity and duty cycle, plus 30 days of the main bedroom's daily min, mean and max.
 
+{% endraw %}
+![Main bedroom section of the dashboard: 24-hour humidity with the bedtime target and daytime floor lines, the hygrostat, the Studio, duty cycle and dew point]({{ "/assets/img/home-climate-bedroom.png" | relative_url }})
+*The main bedroom on a mild, rainy night. The room sat at 50%, above the 45% target, so the hygrostat stayed idle and the Studio stayed off.*
+
+{% raw %}
 A dip below the floor in the daytime is almost always an empty tank or a door left open, and it shows up as a line falling out of the band.
 
 ## Results and lessons
