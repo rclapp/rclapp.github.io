@@ -11,6 +11,7 @@ The artwork is drawn as SVG layers on a 1200 x 900 canvas. The house is fixed at
 two floors of six rooms; each room's width, name and temperature sensor, and each
 window or door sensor's position, come from the config file.
 """
+import html
 import json
 import os
 import sys
@@ -71,7 +72,7 @@ def svg(body, style=""):
 def text(x, y, s, size, fill, weight=None, spacing=None, anchor="middle"):
     extra = (f' font-weight="{weight}"' if weight else "") + (f' letter-spacing="{spacing}"' if spacing else "")
     return (f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="{FONT}" font-size="{size}"'
-            f'{extra} fill="{fill}">{s}</text>')
+            f'{extra} fill="{fill}">{html.escape(s)}</text>')
 
 
 def duct_paths(f):
@@ -117,7 +118,6 @@ def background(cfg):
         b.append(text(cx, top + 32, f["label"], 16, "#6b8096", 700, 4))
         b.append(f'<circle cx="{cx}" cy="{cy}" r="74" fill="none" stroke="#162230" stroke-width="12"/>'
                  f'<circle cx="{cx}" cy="{cy}" r="64" fill="#0a1118" stroke="#33475c" stroke-width="3"/>')
-        b.append(text(cx, cy + 36, "–", 18, "#4f6378"))
         trunk, drops = duct_paths(f)
         b.append(f'<path d="{trunk}" fill="none" stroke="#1a2734" stroke-width="10" stroke-linecap="round"/>')
         b += [f'<path d="{d}" fill="none" stroke="#1a2734" stroke-width="8" stroke-linecap="round"/>' for d in drops]
@@ -272,10 +272,17 @@ def flow_card(cfg, layers):
                 "style": {**pct(ox, oy + 38), "--mdc-icon-size": "clamp(14px, 2vw, 30px)", "color": "#9fb3c8"}})
     for f in cfg["floors"]:
         cx, cy = f["core"]
-        els += [label(f["climate"], cx, cy - 8, BIG, attribute="current_temperature", suffix="°"),
-                label(f["climate"], cx - 30, cy + 30, SMALL, "#8fa3b8", attribute="target_temp_low"),
-                label(f["climate"], cx + 30, cy + 30, SMALL, "#8fa3b8", attribute="target_temp_high"),
-                label(f["action"], cx, f["bot"] - 58, SMALL, "#cfe0ef", spacing="0.15em", upper=True)]
+        # Home Assistant formats temperature attributes with their unit, so no suffix here.
+        els.append(label(f["climate"], cx, cy - 8, BIG, attribute="current_temperature"))
+        # Setpoints, stacked inside the ring: orange is "heat to", blue is "cool to".
+        # heat_cool has both; heat and cool have a single `temperature`.
+        els.append({"type": "conditional", "conditions": [is_state(f["climate"], "heat_cool")], "elements": [
+            label(f["climate"], cx, cy + 24, SMALL, "#ffb47e", attribute="target_temp_low"),
+            label(f["climate"], cx, cy + 42, SMALL, "#8fd3ff", attribute="target_temp_high")]})
+        for mode, color in (("heat", "#ffb47e"), ("cool", "#8fd3ff")):
+            els.append({"type": "conditional", "conditions": [is_state(f["climate"], mode)], "elements": [
+                label(f["climate"], cx, cy + 30, SMALL, color, attribute="temperature")]})
+        els.append(label(f["action"], cx, f["bot"] - 58, SMALL, "#cfe0ef", spacing="0.15em", upper=True))
         els += [label(r["temperature"], (r["a"] + r["z"]) / 2, f["top"] + 165, MID)
                 for r in f["rooms"] if r.get("temperature")]
     for f in cfg["floors"]:
@@ -302,7 +309,8 @@ TRIP = """{%% set c = '%(climate)s' %%}
 {%% else %%}<ha-alert alert-type="success">Sealed: all {{ watched | count }} openings closed</ha-alert>
 {%% endif %%}
 
-**{{ act | upper }}** · {{ state_attr(c, 'current_temperature') }}° now · holding {{ state_attr(c, 'target_temp_low') }}–{{ state_attr(c, 'target_temp_high') }}°
+{%% set lo, hi = state_attr(c, 'target_temp_low'), state_attr(c, 'target_temp_high') %%}
+**{{ act | upper }}** · {{ state_attr(c, 'current_temperature') }}° now{%% if lo is not none and hi is not none %%} · holding {{ lo }}–{{ hi }}°{%% elif state_attr(c, 'temperature') is not none %%} · holding {{ state_attr(c, 'temperature') }}°{%% endif %%}
 
 | | Opening | Since |
 |:-:|:--|--:|

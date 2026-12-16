@@ -25,7 +25,9 @@ function states(demo) {
     S[f.openings] = { s: 'off' };
   }
   if (demo) {
-    // Upstairs heating; main floor paused by an open kitchen window and the patio door.
+    // Upstairs heating in plain heat mode (one setpoint); main floor paused by an
+    // open kitchen window and the patio door.
+    S[up.climate] = { s: 'heat', a: { current_temperature: 68.6, temperature: 69 } };
     S[up.action] = { s: 'heating' };
     S[main.climate] = { s: 'off', a: { current_temperature: 67.5, target_temp_low: 68.5, target_temp_high: 73.5 } };
     S[main.action] = { s: 'off' };
@@ -51,7 +53,9 @@ function html(S) {
     if (el.type === 'image') return `<img src="${el.image}" style="${pos}">`;
     const x = get(S, el.entity);
     if (el.type === 'state-label') {
-      let v = el.attribute ? Number(x.a[el.attribute]).toFixed(1) : x.s + (x.u ? ' ' + x.u : '');
+      // Like Home Assistant: temperature attributes are shown with their unit.
+      if (el.attribute && x.a[el.attribute] === undefined) throw new Error(`${el.entity} has no ${el.attribute}`);
+      let v = el.attribute ? Number(x.a[el.attribute]).toFixed(1) + ' °F' : x.s + (x.u ? ' ' + x.u : '');
       return `<div style="${pos}">${v}${el.suffix || ''}</div>`;
     }
     if (el.type === 'state-icon') {

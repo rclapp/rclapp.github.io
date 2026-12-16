@@ -10,7 +10,7 @@ views:
     column_span: 4
     cards:
     - type: picture-elements
-      image: data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 900' width='1200' height='900'%3E%3Cstyle%3E%3C/style%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230a1018'/%3E%3Cstop offset='1' stop-color='%2305080c'/%3E%3C/linearGradient%3E%3Cpattern id='grid' width='30' height='30' patternUnits='userSpaceOnUse'%3E%3Cpath d='M30 0H0V30' fill='none' stroke='%230f1822' stroke-width='1'/%3E%3C/pattern%3E%3Cpattern id='hatch' width='12' height='12' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'%3E%3Cline x1='0' y1='0' x2='0' y2='12' stroke='%2316202b' stroke-width='4'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='1200' height='900' fill='url(%23sky)'/%3E%3Crect width='1200' height='900' fill='url(%23grid)'/%3E%3Ctext x='1170' y='44' text-anchor='end' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='30' font-weight='700' letter-spacing='6' fill='%23d8e3ee'%3ETHERMAL FLOW%3C/text%3E%3Ctext x='1170' y='70' text-anchor='end' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='15' letter-spacing='4' fill='%235f7184'%3EHVAC %C2%B7 OPENINGS %C2%B7 OUTSIDE%3C/text%3E%3Ccircle cx='120' cy='100' r='76' fill='none' stroke='%231c2a38' stroke-width='10'/%3E%3Ccircle cx='120' cy='100' r='68' fill='%230d151e' stroke='%232c3e52' stroke-width='2'/%3E%3Ctext x='120' y='66' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='14' letter-spacing='3' fill='%236b8096'%3EOUTSIDE%3C/text%3E%3Cpath d='M58,205 L620,72 L1182,205 Z' fill='%230c131b' stroke='%232a3a4c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M75,360 H40 V180 Q40,148 64,136' fill='none' stroke='%2317222e' stroke-width='6'/%3E%3Cpath d='M75,680 H40 V180 Q40,148 64,136' fill='none' stroke='%2317222e' stroke-width='6'/%3E%3Crect x='70' y='205' width='1100' height='310' fill='%230b1219' stroke='%232a3a4c' stroke-width='3'/%3E%3Crect x='79' y='209' width='162' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='160.0' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EBEDROOM%3C/text%3E%3Crect x='249' y='209' width='137' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='317.5' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EKID 1%3C/text%3E%3Crect x='394' y='209' width='152' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='470.0' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EKID 2%3C/text%3E%3Crect x='554' y='209' width='92' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='600.0' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EBATH%3C/text%3E%3Crect x='654' y='209' width='137' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='722.5' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EOFFICE 2%3C/text%3E%3Crect x='799' y='209' width='152' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='875.0' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EOFFICE 1%3C/text%3E%3Crect x='963' y='209' width='203' height='302' rx='6' fill='%230d141c' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='1065' y='237' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='16' font-weight='700' letter-spacing='4' fill='%236b8096'%3EUPSTAIRS%3C/text%3E%3Ccircle cx='1065' cy='360' r='74' fill='none' stroke='%23162230' stroke-width='12'/%3E%3Ccircle cx='1065' cy='360' r='64' fill='%230a1118' stroke='%2333475c' stroke-width='3'/%3E%3Ctext x='1065' y='396' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='18' fill='%234f6378'%3E%E2%80%93%3C/text%3E%3Cpath d='M1001,360 H970 V235 H110' fill='none' stroke='%231a2734' stroke-width='10' stroke-linecap='round'/%3E%3Cpath d='M160.0,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M317.5,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M470.0,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M600.0,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M722.5,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M875.0,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Crect x='142.0' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='299.5' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='452.0' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='582.0' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='704.5' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='857.0' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='411' y='296' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='481' y='296' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='811' y='296' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='891' y='296' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='70' y='525' width='1100' height='310' fill='%230b1219' stroke='%232a3a4c' stroke-width='3'/%3E%3Crect x='79' y='529' width='162' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='160.0' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3ELIVING%3C/text%3E%3Crect x='249' y='529' width='142' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='320.0' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EDINING%3C/text%3E%3Crect x='399' y='529' width='177' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='487.5' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EKITCHEN%3C/text%3E%3Crect x='584' y='529' width='112' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='640.0' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EENTRY%3C/text%3E%3Crect x='704' y='529' width='117' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='762.5' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EPLAY%3C/text%3E%3Crect x='829' y='529' width='122' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='890.0' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EHALL%3C/text%3E%3Crect x='963' y='529' width='203' height='302' rx='6' fill='%230d141c' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='1065' y='557' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='16' font-weight='700' letter-spacing='4' fill='%236b8096'%3EMAIN FLOOR%3C/text%3E%3Ccircle cx='1065' cy='680' r='74' fill='none' stroke='%23162230' stroke-width='12'/%3E%3Ccircle cx='1065' cy='680' r='64' fill='%230a1118' stroke='%2333475c' stroke-width='3'/%3E%3Ctext x='1065' y='716' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='18' fill='%234f6378'%3E%E2%80%93%3C/text%3E%3Cpath d='M1001,680 H970 V555 H110' fill='none' stroke='%231a2734' stroke-width='10' stroke-linecap='round'/%3E%3Cpath d='M160.0,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M320.0,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M487.5,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M640.0,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M762.5,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M890.0,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Crect x='142.0' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='302.0' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='469.5' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='622.0' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='744.5' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='872.0' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='136' y='616' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='296' y='616' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='404' y='616' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='464' y='616' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='526' y='614' width='44' height='52' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2' stroke-dasharray='4 3'/%3E%3Crect x='618' y='614' width='44' height='52' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2' stroke-dasharray='4 3'/%3E%3Crect x='868' y='614' width='44' height='52' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2' stroke-dasharray='4 3'/%3E%3Crect x='40' y='845' width='1150' height='40' fill='url(%23hatch)'/%3E%3Cline x1='30' y1='845' x2='1190' y2='845' stroke='%232a3a4c' stroke-width='3'/%3E%3Cline x1='300' y1='872' x2='328' y2='872' stroke='%23ff8a3d' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='338' y='878' text-anchor='start' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='15' letter-spacing='2' fill='%237d90a4'%3EHEAT%3C/text%3E%3Cline x1='450' y1='872' x2='478' y2='872' stroke='%233fb8ff' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='488' y='878' text-anchor='start' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='15' letter-spacing='2' fill='%237d90a4'%3ECOOL%3C/text%3E%3Cline x1='600' y1='872' x2='628' y2='872' stroke='%23b9c7d6' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='638' y='878' text-anchor='start' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='15' letter-spacing='2' fill='%237d90a4'%3EFAN%3C/text%3E%3Cline x1='750' y1='872' x2='778' y2='872' stroke='%23ff4d5e' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='788' y='878' text-anchor='start' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='15' letter-spacing='2' fill='%237d90a4'%3ELOSS / PAUSED%3C/text%3E%3C/svg%3E
+      image: data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 900' width='1200' height='900'%3E%3Cstyle%3E%3C/style%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230a1018'/%3E%3Cstop offset='1' stop-color='%2305080c'/%3E%3C/linearGradient%3E%3Cpattern id='grid' width='30' height='30' patternUnits='userSpaceOnUse'%3E%3Cpath d='M30 0H0V30' fill='none' stroke='%230f1822' stroke-width='1'/%3E%3C/pattern%3E%3Cpattern id='hatch' width='12' height='12' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'%3E%3Cline x1='0' y1='0' x2='0' y2='12' stroke='%2316202b' stroke-width='4'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='1200' height='900' fill='url(%23sky)'/%3E%3Crect width='1200' height='900' fill='url(%23grid)'/%3E%3Ctext x='1170' y='44' text-anchor='end' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='30' font-weight='700' letter-spacing='6' fill='%23d8e3ee'%3ETHERMAL FLOW%3C/text%3E%3Ctext x='1170' y='70' text-anchor='end' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='15' letter-spacing='4' fill='%235f7184'%3EHVAC %C2%B7 OPENINGS %C2%B7 OUTSIDE%3C/text%3E%3Ccircle cx='120' cy='100' r='76' fill='none' stroke='%231c2a38' stroke-width='10'/%3E%3Ccircle cx='120' cy='100' r='68' fill='%230d151e' stroke='%232c3e52' stroke-width='2'/%3E%3Ctext x='120' y='66' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='14' letter-spacing='3' fill='%236b8096'%3EOUTSIDE%3C/text%3E%3Cpath d='M58,205 L620,72 L1182,205 Z' fill='%230c131b' stroke='%232a3a4c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M75,360 H40 V180 Q40,148 64,136' fill='none' stroke='%2317222e' stroke-width='6'/%3E%3Cpath d='M75,680 H40 V180 Q40,148 64,136' fill='none' stroke='%2317222e' stroke-width='6'/%3E%3Crect x='70' y='205' width='1100' height='310' fill='%230b1219' stroke='%232a3a4c' stroke-width='3'/%3E%3Crect x='79' y='209' width='162' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='160.0' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EBEDROOM%3C/text%3E%3Crect x='249' y='209' width='137' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='317.5' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EKID 1%3C/text%3E%3Crect x='394' y='209' width='152' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='470.0' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EKID 2%3C/text%3E%3Crect x='554' y='209' width='92' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='600.0' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EBATH%3C/text%3E%3Crect x='654' y='209' width='137' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='722.5' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EOFFICE 2%3C/text%3E%3Crect x='799' y='209' width='152' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='875.0' y='493' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EOFFICE 1%3C/text%3E%3Crect x='963' y='209' width='203' height='302' rx='6' fill='%230d141c' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='1065' y='237' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='16' font-weight='700' letter-spacing='4' fill='%236b8096'%3EUPSTAIRS%3C/text%3E%3Ccircle cx='1065' cy='360' r='74' fill='none' stroke='%23162230' stroke-width='12'/%3E%3Ccircle cx='1065' cy='360' r='64' fill='%230a1118' stroke='%2333475c' stroke-width='3'/%3E%3Cpath d='M1001,360 H970 V235 H110' fill='none' stroke='%231a2734' stroke-width='10' stroke-linecap='round'/%3E%3Cpath d='M160.0,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M317.5,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M470.0,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M600.0,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M722.5,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M875.0,235 V268' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Crect x='142.0' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='299.5' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='452.0' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='582.0' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='704.5' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='857.0' y='268' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='411' y='296' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='481' y='296' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='811' y='296' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='891' y='296' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='70' y='525' width='1100' height='310' fill='%230b1219' stroke='%232a3a4c' stroke-width='3'/%3E%3Crect x='79' y='529' width='162' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='160.0' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3ELIVING%3C/text%3E%3Crect x='249' y='529' width='142' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='320.0' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EDINING%3C/text%3E%3Crect x='399' y='529' width='177' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='487.5' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EKITCHEN%3C/text%3E%3Crect x='584' y='529' width='112' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='640.0' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EENTRY%3C/text%3E%3Crect x='704' y='529' width='117' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='762.5' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EPLAY%3C/text%3E%3Crect x='829' y='529' width='122' height='302' rx='6' fill='%230f1822' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='890.0' y='813' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%234f6378'%3EHALL%3C/text%3E%3Crect x='963' y='529' width='203' height='302' rx='6' fill='%230d141c' stroke='%231d2a38' stroke-width='2'/%3E%3Ctext x='1065' y='557' text-anchor='middle' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='16' font-weight='700' letter-spacing='4' fill='%236b8096'%3EMAIN FLOOR%3C/text%3E%3Ccircle cx='1065' cy='680' r='74' fill='none' stroke='%23162230' stroke-width='12'/%3E%3Ccircle cx='1065' cy='680' r='64' fill='%230a1118' stroke='%2333475c' stroke-width='3'/%3E%3Cpath d='M1001,680 H970 V555 H110' fill='none' stroke='%231a2734' stroke-width='10' stroke-linecap='round'/%3E%3Cpath d='M160.0,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M320.0,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M487.5,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M640.0,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M762.5,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M890.0,555 V588' fill='none' stroke='%231a2734' stroke-width='8' stroke-linecap='round'/%3E%3Crect x='142.0' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='302.0' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='469.5' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='622.0' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='744.5' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='872.0' y='588' width='36' height='7' rx='2' fill='%2322313f'/%3E%3Crect x='136' y='616' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='296' y='616' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='404' y='616' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='464' y='616' width='48' height='48' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2'/%3E%3Crect x='526' y='614' width='44' height='52' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2' stroke-dasharray='4 3'/%3E%3Crect x='618' y='614' width='44' height='52' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2' stroke-dasharray='4 3'/%3E%3Crect x='868' y='614' width='44' height='52' rx='5' fill='%230b131b' stroke='%232b3d50' stroke-width='2' stroke-dasharray='4 3'/%3E%3Crect x='40' y='845' width='1150' height='40' fill='url(%23hatch)'/%3E%3Cline x1='30' y1='845' x2='1190' y2='845' stroke='%232a3a4c' stroke-width='3'/%3E%3Cline x1='300' y1='872' x2='328' y2='872' stroke='%23ff8a3d' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='338' y='878' text-anchor='start' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='15' letter-spacing='2' fill='%237d90a4'%3EHEAT%3C/text%3E%3Cline x1='450' y1='872' x2='478' y2='872' stroke='%233fb8ff' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='488' y='878' text-anchor='start' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='15' letter-spacing='2' fill='%237d90a4'%3ECOOL%3C/text%3E%3Cline x1='600' y1='872' x2='628' y2='872' stroke='%23b9c7d6' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='638' y='878' text-anchor='start' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='15' letter-spacing='2' fill='%237d90a4'%3EFAN%3C/text%3E%3Cline x1='750' y1='872' x2='778' y2='872' stroke='%23ff4d5e' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='788' y='878' text-anchor='start' font-family='Roboto,Helvetica,Arial,sans-serif' font-size='15' letter-spacing='2' fill='%237d90a4'%3ELOSS / PAUSED%3C/text%3E%3C/svg%3E
       elements:
       - type: conditional
         conditions:
@@ -401,33 +401,76 @@ views:
           font-variant-numeric: tabular-nums
           text-shadow: 0 0 8px rgba(0,0,0,.8)
         attribute: current_temperature
-        suffix: °
-      - type: state-label
-        entity: climate.upstairs
-        style:
-          left: 86.25%
-          top: 43.33%
-          color: '#8fa3b8'
-          font-size: clamp(7px, 1vw, 14px)
-          font-weight: '700'
-          line-height: '1'
-          white-space: nowrap
-          font-variant-numeric: tabular-nums
-          text-shadow: 0 0 8px rgba(0,0,0,.8)
-        attribute: target_temp_low
-      - type: state-label
-        entity: climate.upstairs
-        style:
-          left: 91.25%
-          top: 43.33%
-          color: '#8fa3b8'
-          font-size: clamp(7px, 1vw, 14px)
-          font-weight: '700'
-          line-height: '1'
-          white-space: nowrap
-          font-variant-numeric: tabular-nums
-          text-shadow: 0 0 8px rgba(0,0,0,.8)
-        attribute: target_temp_high
+      - type: conditional
+        conditions:
+        - condition: state
+          entity: climate.upstairs
+          state: heat_cool
+        elements:
+        - type: state-label
+          entity: climate.upstairs
+          style:
+            left: 88.75%
+            top: 42.67%
+            color: '#ffb47e'
+            font-size: clamp(7px, 1vw, 14px)
+            font-weight: '700'
+            line-height: '1'
+            white-space: nowrap
+            font-variant-numeric: tabular-nums
+            text-shadow: 0 0 8px rgba(0,0,0,.8)
+          attribute: target_temp_low
+        - type: state-label
+          entity: climate.upstairs
+          style:
+            left: 88.75%
+            top: 44.67%
+            color: '#8fd3ff'
+            font-size: clamp(7px, 1vw, 14px)
+            font-weight: '700'
+            line-height: '1'
+            white-space: nowrap
+            font-variant-numeric: tabular-nums
+            text-shadow: 0 0 8px rgba(0,0,0,.8)
+          attribute: target_temp_high
+      - type: conditional
+        conditions:
+        - condition: state
+          entity: climate.upstairs
+          state: heat
+        elements:
+        - type: state-label
+          entity: climate.upstairs
+          style:
+            left: 88.75%
+            top: 43.33%
+            color: '#ffb47e'
+            font-size: clamp(7px, 1vw, 14px)
+            font-weight: '700'
+            line-height: '1'
+            white-space: nowrap
+            font-variant-numeric: tabular-nums
+            text-shadow: 0 0 8px rgba(0,0,0,.8)
+          attribute: temperature
+      - type: conditional
+        conditions:
+        - condition: state
+          entity: climate.upstairs
+          state: cool
+        elements:
+        - type: state-label
+          entity: climate.upstairs
+          style:
+            left: 88.75%
+            top: 43.33%
+            color: '#8fd3ff'
+            font-size: clamp(7px, 1vw, 14px)
+            font-weight: '700'
+            line-height: '1'
+            white-space: nowrap
+            font-variant-numeric: tabular-nums
+            text-shadow: 0 0 8px rgba(0,0,0,.8)
+          attribute: temperature
       - type: state-label
         entity: sensor.upstairs_hvac_action
         style:
@@ -503,33 +546,76 @@ views:
           font-variant-numeric: tabular-nums
           text-shadow: 0 0 8px rgba(0,0,0,.8)
         attribute: current_temperature
-        suffix: °
-      - type: state-label
-        entity: climate.main_floor
-        style:
-          left: 86.25%
-          top: 78.89%
-          color: '#8fa3b8'
-          font-size: clamp(7px, 1vw, 14px)
-          font-weight: '700'
-          line-height: '1'
-          white-space: nowrap
-          font-variant-numeric: tabular-nums
-          text-shadow: 0 0 8px rgba(0,0,0,.8)
-        attribute: target_temp_low
-      - type: state-label
-        entity: climate.main_floor
-        style:
-          left: 91.25%
-          top: 78.89%
-          color: '#8fa3b8'
-          font-size: clamp(7px, 1vw, 14px)
-          font-weight: '700'
-          line-height: '1'
-          white-space: nowrap
-          font-variant-numeric: tabular-nums
-          text-shadow: 0 0 8px rgba(0,0,0,.8)
-        attribute: target_temp_high
+      - type: conditional
+        conditions:
+        - condition: state
+          entity: climate.main_floor
+          state: heat_cool
+        elements:
+        - type: state-label
+          entity: climate.main_floor
+          style:
+            left: 88.75%
+            top: 78.22%
+            color: '#ffb47e'
+            font-size: clamp(7px, 1vw, 14px)
+            font-weight: '700'
+            line-height: '1'
+            white-space: nowrap
+            font-variant-numeric: tabular-nums
+            text-shadow: 0 0 8px rgba(0,0,0,.8)
+          attribute: target_temp_low
+        - type: state-label
+          entity: climate.main_floor
+          style:
+            left: 88.75%
+            top: 80.22%
+            color: '#8fd3ff'
+            font-size: clamp(7px, 1vw, 14px)
+            font-weight: '700'
+            line-height: '1'
+            white-space: nowrap
+            font-variant-numeric: tabular-nums
+            text-shadow: 0 0 8px rgba(0,0,0,.8)
+          attribute: target_temp_high
+      - type: conditional
+        conditions:
+        - condition: state
+          entity: climate.main_floor
+          state: heat
+        elements:
+        - type: state-label
+          entity: climate.main_floor
+          style:
+            left: 88.75%
+            top: 78.89%
+            color: '#ffb47e'
+            font-size: clamp(7px, 1vw, 14px)
+            font-weight: '700'
+            line-height: '1'
+            white-space: nowrap
+            font-variant-numeric: tabular-nums
+            text-shadow: 0 0 8px rgba(0,0,0,.8)
+          attribute: temperature
+      - type: conditional
+        conditions:
+        - condition: state
+          entity: climate.main_floor
+          state: cool
+        elements:
+        - type: state-label
+          entity: climate.main_floor
+          style:
+            left: 88.75%
+            top: 78.89%
+            color: '#8fd3ff'
+            font-size: clamp(7px, 1vw, 14px)
+            font-weight: '700'
+            line-height: '1'
+            white-space: nowrap
+            font-variant-numeric: tabular-nums
+            text-shadow: 0 0 8px rgba(0,0,0,.8)
+          attribute: temperature
       - type: state-label
         entity: sensor.main_floor_hvac_action
         style:
@@ -660,7 +746,8 @@ views:
         {% else %}<ha-alert alert-type="success">Sealed: all {{ watched | count }} openings closed</ha-alert>
         {% endif %}
 
-        **{{ act | upper }}** · {{ state_attr(c, 'current_temperature') }}° now · holding {{ state_attr(c, 'target_temp_low') }}–{{ state_attr(c, 'target_temp_high') }}°
+        {% set lo, hi = state_attr(c, 'target_temp_low'), state_attr(c, 'target_temp_high') %}
+        **{{ act | upper }}** · {{ state_attr(c, 'current_temperature') }}° now{% if lo is not none and hi is not none %} · holding {{ lo }}–{{ hi }}°{% elif state_attr(c, 'temperature') is not none %} · holding {{ state_attr(c, 'temperature') }}°{% endif %}
 
         | | Opening | Since |
         |:-:|:--|--:|
@@ -692,7 +779,8 @@ views:
         {% else %}<ha-alert alert-type="success">Sealed: all {{ watched | count }} openings closed</ha-alert>
         {% endif %}
 
-        **{{ act | upper }}** · {{ state_attr(c, 'current_temperature') }}° now · holding {{ state_attr(c, 'target_temp_low') }}–{{ state_attr(c, 'target_temp_high') }}°
+        {% set lo, hi = state_attr(c, 'target_temp_low'), state_attr(c, 'target_temp_high') %}
+        **{{ act | upper }}** · {{ state_attr(c, 'current_temperature') }}° now{% if lo is not none and hi is not none %} · holding {{ lo }}–{{ hi }}°{% elif state_attr(c, 'temperature') is not none %} · holding {{ state_attr(c, 'temperature') }}°{% endif %}
 
         | | Opening | Since |
         |:-:|:--|--:|

@@ -12,7 +12,7 @@ The [window-pause automation]({% post_url 2026-12-15-hvac-window-pause-floors-ar
 ![Thermal Flow: upstairs heating with orange flow to every room; the main floor paused because a kitchen window and the patio door are open, with heat rising out of the kitchen and a red loss line running outside]({{ "/assets/img/thermal-flow-demo.png" | relative_url }})
 *Upstairs is heating. On the main floor a kitchen window and the patio door are open, so the main floor is paused and the heat is leaking outside.*
 
-- **Each thermostat is a ring** with the current temperature, both setpoints and what it's doing right now.
+- **Each thermostat is a ring** with the current temperature, its setpoint (or both, in heat/cool mode) and what it's doing right now.
 - **Ducts animate** from the thermostat out to a vent in every room: orange for heat, blue for cooling, grey for fan only. When the system is idle they sit dark.
 - **An open window or door** lights its room red, with heat chevrons rising out of it, and a red loss line runs from that floor to the **Outside** node.
 - **A floor that's been paused** by an opening gets a red ring, dashed ducts and a **PAUSED · OPEN** badge.
@@ -142,6 +142,6 @@ It isn't perfect: `vw` follows the screen, not the card. But between a phone and
 2. **Embed the artwork.** Data URIs make the dashboard a single paste, with no `www` folder or file uploads to keep in sync.
 3. **Expose attributes as sensors when you need to branch on them.** One template helper per thermostat unlocked the whole animation.
 4. **Generate it, don't hand-write it.** The config file is the only thing that changes when a sensor goes in. The script also catches layout mistakes before Home Assistant ever sees them.
-5. **Preview without Home Assistant.** A 100-line Playwright script that mimics picture-elements' positioning caught every overlap before I pasted anything.
+5. **Preview without Home Assistant.** A 90-line Playwright script that mimics picture-elements' positioning caught every overlap before I pasted anything.
 
 Next up: more window sensors, which now means one line in the config per sensor.
