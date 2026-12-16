@@ -1,0 +1,165 @@
+{
+  "title": "HVAC Flow",
+  "outside": {
+    "temperature": "sensor.pool_air_temperature",
+    "weather": "weather.home"
+  },
+  "floors": [
+    {
+      "id": "upstairs",
+      "label": "UPSTAIRS",
+      "heading": "Upstairs",
+      "icon": "mdi:home-floor-1",
+      "climate": "climate.upstairs",
+      "action": "sensor.upstairs_hvac_action",
+      "openings": "binary_sensor.upstairs_openings",
+      "runtime_today": "sensor.upstairs_hvac_runtime_today",
+      "openings_today": "sensor.upstairs_openings_open_today",
+      "rooms": [
+        {
+          "name": "BEDROOM",
+          "title": "Main bedroom",
+          "width": 170,
+          "temperature": "sensor.upstairs_temperature"
+        },
+        {
+          "name": "KID 1",
+          "title": "Kid's room 1",
+          "width": 145,
+          "temperature": "sensor.kid1_room_temperature"
+        },
+        {
+          "name": "KID 2",
+          "title": "Kid's room 2",
+          "width": 160,
+          "temperature": "sensor.kid2_room_temperature"
+        },
+        {
+          "name": "BATH",
+          "width": 100
+        },
+        {
+          "name": "OFFICE 2",
+          "width": 145
+        },
+        {
+          "name": "OFFICE 1",
+          "title": "Office",
+          "width": 160,
+          "temperature": "sensor.office_temperature"
+        }
+      ],
+      "sensors": [
+        {
+          "entity": "binary_sensor.kid2_window_left",
+          "room": "KID 2",
+          "x": 435,
+          "kind": "window"
+        },
+        {
+          "entity": "binary_sensor.kid2_window_right",
+          "room": "KID 2",
+          "x": 505,
+          "kind": "window"
+        },
+        {
+          "entity": "binary_sensor.office_window_left",
+          "room": "OFFICE 1",
+          "x": 835,
+          "kind": "window"
+        },
+        {
+          "entity": "binary_sensor.office_window_right",
+          "room": "OFFICE 1",
+          "x": 915,
+          "kind": "window"
+        }
+      ]
+    },
+    {
+      "id": "main_floor",
+      "label": "MAIN FLOOR",
+      "heading": "Main Floor",
+      "icon": "mdi:home-floor-0",
+      "climate": "climate.main_floor",
+      "action": "sensor.main_floor_hvac_action",
+      "openings": "binary_sensor.main_floor_openings",
+      "runtime_today": "sensor.main_floor_hvac_runtime_today",
+      "openings_today": "sensor.main_floor_openings_open_today",
+      "rooms": [
+        {
+          "name": "LIVING",
+          "title": "Living room",
+          "width": 170,
+          "temperature": "sensor.main_floor_temperature"
+        },
+        {
+          "name": "DINING",
+          "width": 150
+        },
+        {
+          "name": "KITCHEN",
+          "title": "Kitchen",
+          "width": 185,
+          "temperature": "sensor.kitchen_temperature"
+        },
+        {
+          "name": "ENTRY",
+          "width": 120
+        },
+        {
+          "name": "PLAY",
+          "width": 125
+        },
+        {
+          "name": "HALL",
+          "width": 130
+        }
+      ],
+      "sensors": [
+        {
+          "entity": "binary_sensor.living_room_window",
+          "room": "LIVING",
+          "x": 160,
+          "kind": "window"
+        },
+        {
+          "entity": "binary_sensor.dining_room_window",
+          "room": "DINING",
+          "x": 320,
+          "kind": "window"
+        },
+        {
+          "entity": "binary_sensor.kitchen_window_left",
+          "room": "KITCHEN",
+          "x": 428,
+          "kind": "window"
+        },
+        {
+          "entity": "binary_sensor.kitchen_window_right",
+          "room": "KITCHEN",
+          "x": 488,
+          "kind": "window"
+        },
+        {
+          "entity": "binary_sensor.patio_door",
+          "room": "KITCHEN",
+          "x": 548,
+          "kind": "door"
+        },
+        {
+          "entity": "binary_sensor.front_door",
+          "room": "ENTRY",
+          "x": 640,
+          "kind": "door"
+        },
+        {
+          "entity": "binary_sensor.garage_entry_door",
+          "room": "HALL",
+          "x": 890,
+          "kind": "door"
+        }
+      ]
+    }
+  ]
+}
