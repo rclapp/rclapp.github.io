@@ -1,0 +1,296 @@
+{
+ "areas": [
+  {
+   "area_id": "bathroom",
+   "name": "Bathroom",
+   "floor_id": "upstairs",
+   "temperature_entity_id": null
+  },
+  {
+   "area_id": "kid_2",
+   "name": "Kid 2",
+   "floor_id": "upstairs",
+   "temperature_entity_id": "sensor.kid_2_temperature"
+  },
+  {
+   "area_id": "office_2",
+   "name": "Office 2",
+   "floor_id": "upstairs",
+   "temperature_entity_id": null
+  },
+  {
+   "area_id": "kid_1",
+   "name": "Kid 1",
+   "floor_id": "upstairs",
+   "temperature_entity_id": "sensor.kid_1_temperature"
+  },
+  {
+   "area_id": "bedroom",
+   "name": "Bedroom",
+   "floor_id": "upstairs",
+   "temperature_entity_id": "sensor.bedroom_temperature"
+  },
+  {
+   "area_id": "office_1",
+   "name": "Office 1",
+   "floor_id": "upstairs",
+   "temperature_entity_id": "sensor.office_1_temperature"
+  },
+  {
+   "area_id": "dining_room",
+   "name": "Dining Room",
+   "floor_id": "main_floor",
+   "temperature_entity_id": null
+  },
+  {
+   "area_id": "hall",
+   "name": "Hall",
+   "floor_id": "main_floor",
+   "temperature_entity_id": null
+  },
+  {
+   "area_id": "entry",
+   "name": "Entry",
+   "floor_id": "main_floor",
+   "temperature_entity_id": null
+  },
+  {
+   "area_id": "playroom",
+   "name": "Playroom",
+   "floor_id": "main_floor",
+   "temperature_entity_id": null
+  },
+  {
+   "area_id": "living_room",
+   "name": "Living Room",
+   "floor_id": "main_floor",
+   "temperature_entity_id": "sensor.living_room_temperature"
+  },
+  {
+   "area_id": "kitchen",
+   "name": "Kitchen",
+   "floor_id": "main_floor",
+   "temperature_entity_id": "sensor.kitchen_temperature"
+  }
+ ],
+ "entities": [
+  {
+   "entity_id": "binary_sensor.main_floor_openings",
+   "area_id": null,
+   "labels": [],
+   "state": "off",
+   "friendly_name": "Main Floor Openings",
+   "device_class": "window"
+  },
+  {
+   "entity_id": "binary_sensor.upstairs_openings",
+   "area_id": null,
+   "labels": [],
+   "state": "off",
+   "friendly_name": "Upstairs Openings",
+   "device_class": "window"
+  },
+  {
+   "entity_id": "binary_sensor.front_door",
+   "area_id": "entry",
+   "labels": [
+    "hvac_pause"
+   ],
+   "state": "off",
+   "friendly_name": "Front Door",
+   "device_class": "door"
+  },
+  {
+   "entity_id": "binary_sensor.garage_door",
+   "area_id": "hall",
+   "labels": [
+    "hvac_pause"
+   ],
+   "state": "off",
+   "friendly_name": "Door to Garage",
+   "device_class": "door"
+  },
+  {
+   "entity_id": "binary_sensor.kid_2_window_right",
+   "area_id": "kid_2",
+   "labels": [],
+   "state": "off",
+   "friendly_name": "Kid 2 Window Right",
+   "device_class": "window"
+  },
+  {
+   "entity_id": "binary_sensor.kid_2_window_left",
+   "area_id": "kid_2",
+   "labels": [],
+   "state": "off",
+   "friendly_name": "Kid 2 Window Left",
+   "device_class": "window"
+  },
+  {
+   "entity_id": "binary_sensor.office_window_left",
+   "area_id": "office_1",
+   "labels": [],
+   "state": "off",
+   "friendly_name": "Office Window Left",
+   "device_class": "window"
+  },
+  {
+   "entity_id": "binary_sensor.office_window_right",
+   "area_id": "office_1",
+   "labels": [],
+   "state": "off",
+   "friendly_name": "Office Window Right",
+   "device_class": "window"
+  },
+  {
+   "entity_id": "binary_sensor.kitchen_window_left",
+   "area_id": "kitchen",
+   "labels": [],
+   "state": "off",
+   "friendly_name": "Kitchen Window Left",
+   "device_class": "window"
+  },
+  {
+   "entity_id": "binary_sensor.kitchen_window_right",
+   "area_id": "kitchen",
+   "labels": [],
+   "state": "off",
+   "friendly_name": "Kitchen Window Right",
+   "device_class": "window"
+  },
+  {
+   "entity_id": "binary_sensor.living_room_window",
+   "area_id": "living_room",
+   "labels": [],
+   "state": "off",
+   "friendly_name": "Living Room Window",
+   "device_class": "window"
+  },
+  {
+   "entity_id": "binary_sensor.dining_room_window",
+   "area_id": "dining_room",
+   "labels": [],
+   "state": "off",
+   "friendly_name": "Dining Room Window",
+   "device_class": "window"
+  },
+  {
+   "entity_id": "binary_sensor.patio_door",
+   "area_id": "kitchen",
+   "labels": [
+    "hvac_pause"
+   ],
+   "state": "off",
+   "friendly_name": "Patio Door",
+   "device_class": "door"
+  },
+  {
+   "entity_id": "binary_sensor.dining_room_window_left",
+   "area_id": "dining_room",
+   "labels": [],
+   "state": "off",
+   "friendly_name": "Dining Room Window Left",
+   "device_class": "window"
+  }
+ ],
+ "climate": {
+  "upstairs": {
+   "state": "heat_cool",
+   "attributes": {
+    "hvac_action": "idle",
+    "current_temperature": 68.8,
+    "target_temp_low": 68.5,
+    "target_temp_high": 73.5,
+    "temperature": null
+   }
+  },
+  "main_floor": {
+   "state": "heat_cool",
+   "attributes": {
+    "hvac_action": "heating",
+    "current_temperature": 68.0,
+    "target_temp_low": 68.5,
+    "target_temp_high": 73.5,
+    "temperature": null
+   }
+  }
+ },
+ "temperatures": {
+  "sensor.bedroom_temperature": 68.2,
+  "sensor.kid_1_temperature": 68.6,
+  "sensor.kid_2_temperature": 69.0,
+  "sensor.office_1_temperature": 70.2,
+  "sensor.living_room_temperature": 70.6,
+  "sensor.kitchen_temperature": 71.4,
+  "sensor.outside_temperature": 37
+ },
+ "config": {
+  "type": "custom:thermal-flow-card",
+  "outside": "sensor.outside_temperature",
+  "weather": "weather.home",
+  "floors": [
+   {
+    "floor": "upstairs",
+    "climate": "climate.upstairs",
+    "openings": "binary_sensor.upstairs_openings",
+    "rooms": [
+     {
+      "area": "bedroom",
+      "name": "BEDROOM"
+     },
+     {
+      "area": "kid_1",
+      "name": "KID 1"
+     },
+     {
+      "area": "kid_2",
+      "name": "KID 2"
+     },
+     {
+      "area": "bathroom",
+      "name": "BATH"
+     },
+     {
+      "area": "office_2",
+      "name": "OFFICE 2"
+     },
+     {
+      "area": "office_1",
+      "name": "OFFICE 1"
+     }
+    ]
+   },
+   {
+    "floor": "main_floor",
+    "climate": "climate.main_floor",
+    "openings": "binary_sensor.main_floor_openings",
+    "rooms": [
+     {
+      "area": "living_room",
+      "name": "LIVING"
+     },
+     {
+      "area": "dining_room",
+      "name": "DINING"
+     },
+     {
+      "area": "kitchen",
+      "name": "KITCHEN"
+     },
+     {
+      "area": "entry",
+      "name": "ENTRY"
+     },
+     {
+      "area": "playroom",
+      "name": "PLAY"
+     },
+     {
+      "area": "hall",
+      "name": "HALL"
+     }
+    ]
+   }
+  ]
+ }
+}

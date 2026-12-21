@@ -20,6 +20,8 @@ The [window-pause automation]({% post_url 2026-12-15-hvac-window-pause-floors-ar
 
 Tap anything to open its details. It's built only from Home Assistant's stock cards, with no custom frontend add-ons.
 
+> **Update:** the dashboard now draws itself. A small custom card reads the floors, areas and labels directly, so a new window sensor shows up once it has an area, with no config or YAML to touch. See [A card that draws itself](#a-card-that-draws-itself). The generator described below still works if you'd rather stay on stock cards.
+
 ## How it works
 
 The display is one **picture-elements** card. That card puts an image down and lets you place live elements on top of it at percentage positions: state labels, icons, other images. It also has **conditional** elements, which show their children only while some entities are in given states.
@@ -136,6 +138,60 @@ It isn't perfect: `vw` follows the screen, not the card. But between a phone and
 ![The same dashboard on a phone, idle, with the main floor fan running]({{ "/assets/img/thermal-flow-phone.png" | relative_url }})
 *On a phone: upstairs idle, the main floor running its fan, everything closed.*
 
+## A card that draws itself
+
+The generator fixed the hand-placing, but it still left a loop: add a sensor, edit the config, rebuild, paste 65 KB of YAML. Even when an AI assistant did the editing, I was still the one pasting. The window-pause automation never had that problem. It finds sensors by floor, area and label each time it runs, so the dashboard should too.
+
+So the diagram is now a single custom card, [`thermal-flow-card.js`]({{ "/assets/thermal-flow/card/thermal-flow-card.js" | relative_url }}), about 570 lines of plain JavaScript with no build step. It uses the same artwork, drawn at runtime from what Home Assistant already knows:
+
+- **Floors and rooms** come from the floor registry and each floor's areas.
+- **Windows** are binary sensors shown as *Window* in one of those areas. The area can be set on the entity or inherited from its device.
+- **Doors** are sensors with the `hvac_pause` label. Anything labelled `hvac_ignore` is skipped. These are exactly the automation's rules, so the diagram and the automation can't disagree.
+- **Room temperatures** come from each area's own *Temperature sensor* setting, the same one Home Assistant's area cards use. Before this, the mapping lived only in my config file.
+- **Order within a room** puts windows before doors, and "Left" before "Right", so pairs of sensors land the way they're mounted.
+
+Here is the test that convinced me. The fixture gets a new bathroom window whose only link to the house is its device's area, plus a vent sensor labelled `hvac_ignore` in the same room. The window appears and glows; the vent doesn't:
+
+![The card after adding a bathroom window: the bath room upstairs is outlined in red with heat rising from a new window icon, without any change to the card's configuration]({{ "/assets/img/thermal-flow-card-new-sensor.png" | relative_url }})
+*A window added to the bathroom shows up on its own. Nothing in the card's config changed.*
+
+The whole card config is now the floors, their thermostats, and optional short names for the rooms:
+
+```yaml
+type: custom:thermal-flow-card
+outside: sensor.outside_temperature
+weather: weather.home
+floors:
+  - floor: upstairs
+    climate: climate.upstairs
+    openings: binary_sensor.upstairs_openings
+    rooms:
+      - {area: bedroom, name: BEDROOM}
+      - {area: kid_1, name: KID 1}
+  - floor: main_floor
+    climate: climate.main_floor
+    openings: binary_sensor.main_floor_openings
+```
+
+Areas you don't list are added after the listed ones, by name, so a new room shows up too. `openings` is optional; without it, the floor counts as open whenever any of its sensors is.
+
+Drawing the SVG in the card also properly fixed the phone problem from the previous section. The card watches its own width, so the numbers grow when the card is narrow, instead of following the screen width.
+
+**Installing it** is a one-time step:
+
+1. Copy `thermal-flow-card.js` into your config's `www` folder. With the File editor add-on that's `homeassistant/www/`. Restart once if you just created the folder.
+2. Settings → Dashboards → ⋮ → **Resources** → add `/local/thermal-flow-card.js` as a **JavaScript module**.
+3. Add the card with the config above.
+
+It isn't on HACS. This is the version I run, and I don't plan to keep changing it.
+
+[`render.js`]({{ "/assets/thermal-flow/card/render.js" | relative_url }}) renders the card in headless Chromium with a mocked `hass` built from [`fixture.json`]({{ "/assets/thermal-flow/card/fixture.json" | relative_url }}). It checks:
+
+- room order and sensor placement;
+- the device-area and `hvac_ignore` cases above;
+- the paused state and the setpoints;
+- that tapping an icon opens its details.
+
 ## Lessons
 
 1. **picture-elements plus conditional layers goes a long way.** If every overlay is a full-size transparent image, the positioning problem disappears.
@@ -143,5 +199,6 @@ It isn't perfect: `vw` follows the screen, not the card. But between a phone and
 3. **Expose attributes as sensors when you need to branch on them.** One template helper per thermostat unlocked the whole animation.
 4. **Generate it, don't hand-write it.** The config file is the only thing that changes when a sensor goes in. The script also catches layout mistakes before Home Assistant ever sees them.
 5. **Preview without Home Assistant.** A 90-line Playwright script that mimics picture-elements' positioning caught every overlap before I pasted anything.
+6. **Let the registry be the config.** Floors, areas and labels were already the single source of truth for the automation. Once the dashboard reads them too, adding a sensor is one step in Home Assistant and nothing else.
 
-Next up: more window sensors, which now means one line in the config per sensor.
+Next up: more window sensors, which now means setting each one's area and nothing else.
