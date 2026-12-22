@@ -1,12 +1,6 @@
 # rclapp.github.io
 
-Jekyll site served by GitHub Pages (minima theme). No build tooling needed: GitHub builds it on push.
-
-## Publish
-
-1. Make this repo public (Settings → General → Danger Zone → Change visibility).
-2. Settings → Pages → Build and deployment → Source: **Deploy from a branch**, Branch: **main** / **(root)**.
-3. The site appears at https://rclapp.github.io a minute or two later.
+Ryan Clapp's blog: <https://rclapp.github.io>. A Jekyll site with the minima theme, built by GitHub Pages on every push to `main`. It takes a minute or two to appear.
 
 ## Add a post
 
@@ -15,15 +9,16 @@ Create `_posts/YYYY-MM-DD-short-title.md` with front matter:
 ```yaml
 ---
 title: "Post title"
-description: "One sentence, used for the Facebook / link preview."
-image: /assets/img/some-screenshot.png   # optional preview image
+description: "One sentence. Shown under the title on the home page and in link previews."
+image: /assets/img/some-screenshot.png   # optional, for link previews: 1200×630
 ---
 ```
 
-Wrap any Home Assistant templates in `{% raw %}` … `{% endraw %}`, otherwise Jekyll
-tries to render the `{{ }}` and `{% %}` itself.
+Wrap Home Assistant templates in `{% raw %}` … `{% endraw %}`, otherwise Jekyll tries to render the `{{ }}` and `{% %}` itself.
 
-## Preview image
+A post dated in the future isn't published until that day's next build. A post with `redirect_to:` sends readers to a project's own site.
 
-Facebook and other sites show `image:` from the front matter in the link card.
-Put a 1200×630 screenshot in `assets/img/` and set `image:` on the post.
+## Theme changes
+
+- `_layouts/home.html`: the home page, with each post's description.
+- `_includes/footer.html`: the footer, without the name twice.

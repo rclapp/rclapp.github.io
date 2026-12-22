@@ -1,6 +1,6 @@
 ---
 title: "Thermal Flow: a hybrid-car style dashboard for the HVAC"
-description: "A live cross-section of the house where heat flows from each thermostat to its rooms, open windows glow and leak, and a paused floor turns red. Built from stock Home Assistant cards and generated SVG."
+description: "A live cross-section of the house where heat flows from each thermostat to its rooms, open windows glow and leak, and a paused floor turns red. One small custom card draws it from the floors, areas and labels in Home Assistant."
 image: /assets/img/thermal-flow-demo.png
 tags: [home-assistant, hvac, dashboard, svg, picture-elements]
 ---
@@ -18,11 +18,14 @@ The [window-pause automation]({% post_url 2026-12-15-hvac-window-pause-floors-ar
 - **A floor that's been paused** by an opening gets a red ring, dashed ducts and a **PAUSED · OPEN** badge.
 - **Outside** is the pool controller's air sensor, a real reading at the house rather than the forecast. Rooms with a temperature sensor show their reading.
 
-Tap anything to open its details. It's built only from Home Assistant's stock cards, with no custom frontend add-ons.
+Tap anything to open its details.
 
-> **Update:** the dashboard now draws itself. A small custom card reads the floors, areas and labels directly, so a new window sensor shows up once it has an area, with no config or YAML to touch. See [A card that draws itself](#a-card-that-draws-itself). The generator described below still works if you'd rather stay on stock cards.
+There are two versions:
 
-## How it works
+- **The one I run** is [a small custom card that draws itself](#a-card-that-draws-itself). It reads the floors, areas and labels directly, so a new window sensor shows up once it has an area.
+- **The first one** uses only Home Assistant's stock cards, with the artwork made by a script. It still works if you'd rather not add a custom card, and it's where the drawing tricks come from, so I'll start there.
+
+## The first version: stock cards
 
 The display is one **picture-elements** card. That card puts an image down and lets you place live elements on top of it at percentage positions: state labels, icons, other images. It also has **conditional** elements, which show their children only while some entities are in given states.
 
@@ -105,7 +108,7 @@ The two "today" numbers are **History stats** helpers (also in the Helpers UI), 
 Plus the same two for upstairs. Below the trip computers, two 24-hour history graphs show each system's activity and openings as timelines, and every room's temperature against outside.
 {% endraw %}
 
-## Generating it
+### Generating it
 
 Hand-placing 50 elements and writing 24 SVG files is not something I wanted to do twice, and every new window sensor means another overlay. So the whole dashboard comes out of a small script that reads a config file:
 
@@ -125,7 +128,7 @@ The house shape is fixed: two floors of six rooms, with the thermostat on the ri
 
 To install the output: Settings → Dashboards → **Add dashboard** → *New dashboard from scratch*. Open it, then ✏️ → ⋮ → **Raw configuration editor**, paste `dashboard.yaml` and save.
 
-## Making it readable on a phone
+### Making it readable on a phone
 
 The canvas is 1200 × 900, and on a phone it's drawn about a third that size. Text baked into the SVG scales with it, so the room names are drawn large. The live labels are HTML on top of the image, and their size doesn't scale with the card. A fixed pixel size is either huge on a desktop or overlapping on a phone, so every label uses a clamped viewport size:
 

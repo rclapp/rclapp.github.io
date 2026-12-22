@@ -141,7 +141,7 @@ actions:
 
 **Runtime tracking.** Each Studio has two `history_stats` sensors: hours on today, and a rolling 24-hour duty cycle. These showed the real story quickly. On one day the main bedroom Studio ran 83% of the time and a kid's room only 21%. Rooms on the same target can need very different amounts of water.
 
-**Water-empty alert.** A humidifier that runs dry overnight is worse than none, because you assume it's working. The history showed exactly that: both Studios ran their tanks dry around 8 pm one night and sat idle until they were refilled the next day. So now each Studio's low-water sensor triggers an alert after 2 minutes on:
+**Water-empty alert.** A humidifier that runs dry overnight is worse than none, because you assume it's working. The history showed exactly that: two Studios ran their tanks dry around 8 pm one night and sat idle until they were refilled the next day. So now each Studio's low-water sensor triggers an alert after 2 minutes on:
 
 - a phone notification, any time;
 - an announcement on the kitchen Echo, but only between 7 am and 9 pm.

@@ -174,7 +174,7 @@ A new window that's missing from that list is nearly always still typed "Opening
 
 **A template shortcut the visual editor can't show.** HA accepts `- condition: "{{ ... }}"` as a shortcut for a template condition, and it runs fine. The visual editor, though, can't display it and flags the step as an error. Writing it out in full (`condition: template` plus `value_template:`) makes the editor happy.
 
-**The red X on a condition isn't an error.** After a run, the editor marks each condition with the result of its last check. An orange X means it came out *false*. Often that's the good outcome: there was nothing to do, so it stopped there. It looks just like an error badge, and I spent longer than I'd like to admit on it.
+**The X on a condition isn't an error.** After a run, the editor marks each condition with the result of its last check. An X means it came out *false*. Often that's the good outcome: there was nothing to do, so it stopped there. It looks just like an error badge, and I spent longer than I'd like to admit on it.
 
 ## Results and lessons
 
