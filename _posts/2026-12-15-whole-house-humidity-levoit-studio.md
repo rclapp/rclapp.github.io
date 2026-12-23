@@ -31,7 +31,7 @@ So every room is controlled by a sensor away from the humidifier, and the Studio
 
 | Room | Controlling sensor | Also shown |
 | --- | --- | --- |
-| Main bedroom | Ecobee thermostat (upstairs) | Studio in-plume RH, nightstand Echo temperature |
+| Main bedroom | Sonoff SNZB-02D by the bed (the Ecobee until Dec 23, see the update below) | Ecobee upstairs RH, Studio in-plume RH, nightstand Echo temperature |
 | Kid's room 1 | Sonoff SNZB-02D (Zigbee) | Studio in-plume RH, Ecobee room sensor |
 | Kid's room 2 | Sonoff SNZB-02D (Zigbee) | Studio in-plume RH, sensor battery |
 
@@ -84,10 +84,10 @@ The rooms only need to be at target while we sleep, so the hygrostats chase the 
 
 The 3 pm start came from the history, not a guess:
 
-- **Main bedroom, 38% → 45%:** about 2.5–3 hours with the Studio running continuously.
+- **Main bedroom, 38% → 45% (Ecobee readings):** about 2.5–3 hours with the Studio running continuously.
 - **Kid's room, daytime, 41% → 45%:** about 5 hours, most likely with the door open. The same climb at night, door shut, was much faster.
 
-Starting at 3 pm leaves enough margin for the slow case to land by bedtime. Each room has its own `ramp_start` in the automation, so a fast room can start later once there's more data.
+Starting at 3 pm leaves enough margin for the slow case to land by bedtime. Each room has its own `ramp_start` in the automation, so a room can start later once there's more data. After a week the main bedroom moved to 6 pm to save water.
 
 The automation runs every 15 minutes and at HA startup. For each room it works out whether it's inside the bedtime window, sets the hygrostat to the bedtime target or the daytime floor, and turns the hygrostat back on if it's off. A manual change is undone within 15 minutes; to pause the whole thing, turn the automation off.
 
@@ -103,7 +103,7 @@ variables:
   end_time: "07:00"
   rooms:
     - hygrostat: humidifier.bedroom_humidity
-      ramp_start: "15:00"
+      ramp_start: "18:00"
     - hygrostat: humidifier.kid1_room_humidity
       ramp_start: "15:00"
     - hygrostat: humidifier.kid2_room_humidity
@@ -186,10 +186,27 @@ The dashboard answers one question per room at a glance: is the humidity inside 
 
 {% endraw %}
 ![Main bedroom section of the dashboard: 24-hour humidity with the bedtime target and daytime floor lines, the hygrostat, the Studio, duty cycle and dew point]({{ "/assets/img/home-climate-bedroom.png" | relative_url }})
-*The main bedroom on a mild, rainy night. The room sat at 50%, above the 45% target, so the hygrostat stayed idle and the Studio stayed off.*
+*The main bedroom on a mild, rainy night, back when it was controlled by the Ecobee. The room sat at 50%, above the 45% target, so the hygrostat stayed idle and the Studio stayed off.*
 
 {% raw %}
 A dip below the floor in the daytime is almost always an empty tank or a door left open, and it shows up as a line falling out of the band.
+
+## Update, Dec 23: the bedroom was chasing the wrong number
+
+After a week, the main bedroom was the problem room. Its Studio ran 12–13 hours a day, went through a full tank a day, and often still stopped short of 45%. Moving its start from 3 pm to 6 pm didn't help. It just ran nonstop from 6 pm to 7 am instead, 13 hours, and topped out at 44%.
+
+Then I added four more SNZB-02Ds: one by the bed, and three downstairs in the dining room, playroom and front entry. Side by side, both Ecobees read about 5 points lower than the Sonoffs:
+
+| Floor | Ecobee | Sonoff |
+| --- | --- | --- |
+| Main bedroom | 40% | 44.9% |
+| Main floor | 36% | 40.7–41.3% (three sensors) |
+
+The Sonoffs agree with each other within a point. So the kids' rooms were held to 45% on the Sonoff scale, while the bedroom was held to 45% on the Ecobee scale, roughly 50% by the Sonoff. One Studio can't do that in our room, so it never shut off.
+
+The bedroom hygrostat now reads its own Sonoff, like the kids' rooms. I don't know yet which brand is closer to the truth; a salt test would tell. For control it doesn't matter, as long as every room uses the same kind of sensor.
+
+Downstairs now has a "main floor humidity" sensor: the mean of the dining room and playroom Sonoffs, from HA's Min/Max helper. It's ready for a bigger humidifier. The Ecobee stays on the dashboard as a reference line, out of the average, and the front entry is shown but not averaged, because the two-story foyer and the front door make it swing.
 
 ## Results and lessons
 
@@ -198,11 +215,12 @@ The bedrooms now climb from the daytime floor to the bedtime target before we go
 What I'd tell anyone copying this:
 
 1. **Never control on the humidifier's own sensor.** A cheap Zigbee sensor across the room is the best money in the whole build.
-2. **Put targets in sensors, not inside automations.** One source of truth means the chart, the schedule and the hygrostats can't disagree.
-3. **Measure the ramp before you pick a schedule.** Ours varied from under 3 hours to 5 depending on the room and the door.
-4. **Alert on empty tanks.** Most "it isn't working" moments were really "it ran out of water".
-5. **Don't poll the cloud harder.** Leave the integration's polling interval alone; the VeSync cloud punishes it.
+2. **Use the same sensor model in every room.** Our Ecobees and Sonoffs disagree by about 5 points, enough to make one room run nonstop while the others cycled normally.
+3. **Put targets in sensors, not inside automations.** One source of truth means the chart, the schedule and the hygrostats can't disagree.
+4. **Measure the ramp before you pick a schedule.** Ours varied from under 3 hours to 5 depending on the room and the door.
+5. **Alert on empty tanks.** Most "it isn't working" moments were really "it ran out of water".
+6. **Don't poll the cloud harder.** Leave the integration's polling interval alone; the VeSync cloud punishes it.
 
-Next up: tuning each room's ramp start from a few more days of data, and deciding between the Studio's auto mode and a fixed mist level in fan mode, which is quieter to reason about but loses the unit's own 60% backstop. And once Studio support lands upstream in `pyvesync` and HA core, the custom integration goes away.
+Next up: a bigger humidifier for the main floor, controlled on the new average, tuning each room's ramp start now that every room reads the same kind of sensor, and deciding between the Studio's auto mode and a fixed mist level in fan mode, which is quieter to reason about but loses the unit's own 60% backstop. And once Studio support lands upstream in `pyvesync` and HA core, the custom integration goes away.
 
 {% endraw %}
